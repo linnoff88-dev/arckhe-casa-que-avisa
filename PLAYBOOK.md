@@ -133,5 +133,5 @@ cada hora, ou com `python3 casa.py --limpar`.
 ## 7. Próximos passos
 
 - Trocar o sensor: qualquer aparelho que abra um endereço da rede serve.
-- Usar regras mais finas, como linha cruzada, com o [monitoramento-de-video](https://github.com/inematds/monitoramento-de-video).
+- Usar regras mais finas, como linha cruzada, com o [monitoramento-de-video](https://github.com/linnoff88-dev/monitoramento-de-video).
 - Adaptar para outro aviso: freezer aberto, caixa-d'água, porta da oficina.

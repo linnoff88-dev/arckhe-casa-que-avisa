@@ -1,6 +1,6 @@
 # Casa que Avisa
 
-[![Casa que Avisa: você olha pelo celular e decide a resposta](guia/assets/banner.jpg)](https://inematds.github.io/casa-que-avisa/guia/)
+[![Casa que Avisa: você olha pelo celular e decide a resposta](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-casa-que-avisa/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -13,14 +13,14 @@ computador ligado, Python 3.10 ou mais novo e o celular no mesmo Wi-Fi.
 
 ## 📖 Guia de uso
 
-Guia completo, sem nada técnico: **https://inematds.github.io/casa-que-avisa/guia/**
+Guia completo, sem nada técnico: **https://linnoff88-dev.github.io/arckhe-casa-que-avisa/guia/**
 
-Treinar agora, sem instalar: **https://inematds.github.io/casa-que-avisa/simulador/** · Construir do zero: [PLAYBOOK.md](PLAYBOOK.md)
+Treinar agora, sem instalar: **https://linnoff88-dev.github.io/arckhe-casa-que-avisa/simulador/** · Construir do zero: [PLAYBOOK.md](PLAYBOOK.md)
 
 ## Peça para a sua IA
 
 ```text
-Leia o repositório https://github.com/inematds/casa-que-avisa (README e CUIDADOS.md). Me explique em linguagem simples o que ele faz e o que ele não faz. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes, me mostre que passaram e abra a página no meu navegador com um alerta de teste. Depois me ajude a abrir no celular do mesmo Wi-Fi e passe comigo a lista de cuidados. Não ligue câmera, luz ou sirene de verdade sem eu pedir. A sirene só toca quando eu tocar no botão. Em caso de invasão, o certo é ligar 190.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-casa-que-avisa (README e CUIDADOS.md). Me explique em linguagem simples o que ele faz e o que ele não faz. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes, me mostre que passaram e abra a página no meu navegador com um alerta de teste. Depois me ajude a abrir no celular do mesmo Wi-Fi e passe comigo a lista de cuidados. Não ligue câmera, luz ou sirene de verdade sem eu pedir. A sirene só toca quando eu tocar no botão. Em caso de invasão, o certo é ligar 190.
 ```
 
 ## Quanto custa
@@ -50,7 +50,7 @@ Este kit serve para a sua casa avisar no celular e deixar a resposta na sua mão
 
 ## O processo, do início ao fim
 
-1. ⚙️ Baixar: `git clone https://github.com/inematds/casa-que-avisa && cd casa-que-avisa`
+1. ⚙️ Baixar: `git clone https://github.com/linnoff88-dev/arckhe-casa-que-avisa && cd casa-que-avisa`
 2. ⚙️ Testar: `python3 -m unittest tests.test_casa` → `OK` (sem OpenCV, os 3 testes da câmera são pulados)
 3. ⚙️ Abrir: `python3 casa.py` e copiar o endereço "No celular ou navegador" no navegador
 4. 🧠 Em outro terminal, criar um alerta: `python3 casa.py --testar portao`, e responder na página
@@ -77,7 +77,7 @@ A sirene para sozinha depois de `sirene_max_s`.
 **Aviso com a página fechada.** O navegador só toca o som com a página aberta. Para outro aviso, ponha um comando seu em
 `ao_avisar`; ele roda no alerta e em até 3 lembretes se ninguém responder.
 
-**Junto com o [monitoramento-de-video](https://github.com/inematds/monitoramento-de-video):** as regras de lá (linha,
+**Junto com o [monitoramento-de-video](https://github.com/linnoff88-dev/arckhe-monitoramento-de-video):** as regras de lá (linha,
 permanência) podem chamar o endereço do sensor pelo `--ao-avisar`.
 
 | arquivo | para que serve |
@@ -97,4 +97,4 @@ permanência) podem chamar o endereço do sensor pelo `--ao-avisar`.
 - Vê movimento, não reconhece pessoas. Bicho, galho e troca de luz podem avisar.
 - Não dispara nada, não mira e não liga sirene sozinho. Isso é regra do projeto, não falta de recurso.
 
-Licença MIT. INEMA.CLUB: https://inema.club
+Licença MIT. ARCKHÉ AI: https://github.com/linnoff88-dev/arckhe-casa-que-avisa
